@@ -1,6 +1,6 @@
 # Team Rule
 ## PR 형식
-<li> [Client]edit: readme
+<li> [Client] edit: readme
 
 ## Commit Message 형식
 <li> [title] / body<br>
