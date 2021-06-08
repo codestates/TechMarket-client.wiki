@@ -11,4 +11,4 @@ Tech Market에서는 거래자의 거래 내역에 따라 신뢰도를 확인할
 
 ## 와이어프레임
 
-![와이어프레임](file:///Users/ahrimahn/Desktop/TechMarketFigma.png)
+![와이어프레임](https://user-images.githubusercontent.com/42288789/121108664-18d76500-c845-11eb-843e-b1ce601f95f7.png)
