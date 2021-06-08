@@ -11,4 +11,5 @@ Tech Market에서는 거래자의 거래 내역에 따라 신뢰도를 확인할
 
 ## 와이어프레임
 
-![alt text](TechMarketFigma.png "Title")
+![image](/Users/ahrimahn/Desktop/TechMarketFigma.png)
+
