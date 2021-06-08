@@ -1,4 +1,4 @@
-유지원
-안아림
-임현택
-이승현
+<li>유지원: front-end
+<li>안아림: front-end
+<li>임현택: back-end
+<li>이승현: back-end
