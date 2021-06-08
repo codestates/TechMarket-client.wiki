@@ -9,5 +9,6 @@ Tech Market에서는 거래자의 거래 내역에 따라 신뢰도를 확인할
 
 **"믿을 수 있는 중고거래 사이트, Tech Market으로 놀러오세요"**
 
-#와이어프레임
+## 와이어프레임
 
+![alt text](TechMarketFigma.png "Title")
