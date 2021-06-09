@@ -20,7 +20,7 @@
 <li> ex) LoginPage
 
 ## 버전
-<li>Node v14.16.0
+<li>Node v14.17.0
 <li>NPM v6.14.11
 
 ## 코딩 규칙
