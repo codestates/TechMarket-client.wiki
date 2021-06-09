@@ -6,8 +6,6 @@
 <li> [title] / body<br>
 <li> [Update] mypage
 
-## Issue 형식
-
 ## branch 이름 형식
 [참고자료](https://velog.io/@kim-jaemin420/Git-branch-naming)
 <li> feature/login
