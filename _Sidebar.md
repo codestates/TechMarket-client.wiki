@@ -7,12 +7,12 @@
 * Plan
   * [Requirements](https://github.com/codestates/TechMarket-client/wiki/Requirements)
   * [DB schema](https://github.com/codestates/TechMarket-client/wiki/DataBase-schema)
-  * Prototype
+  * [FlowChart]()
   * Wireframe
   * UI Design
   * Final App View
   * API
-  * FlowChart
+  
 
 * Reference
 
