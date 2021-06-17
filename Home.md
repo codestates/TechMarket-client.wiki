@@ -3,8 +3,7 @@
 LOGO
 <br>
 <br>
-<img src="https://images.velog.io/images/iooi75/post/2bd7c4df-fd67-47f2-8861-e2efc0e407c0/Screen%20Shot%202021-06-17%20at%2011.10.13%20AM.png" width="500" height="350"> 
-<br>
+<img src="https://images.velog.io/images/iooi75/post/2bd7c4df-fd67-47f2-8861-e2efc0e407c0/Screen%20Shot%202021-06-17%20at%2011.10.13%20AM.png" width="400" height="300"> 
 <br>
 
 
