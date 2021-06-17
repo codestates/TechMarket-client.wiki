@@ -5,14 +5,14 @@
   * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
 * Plan
- * Requirements
- * DB schema
- * Prototype
- * Wireframe
- * UI Design
- * Final App View
- * API
- * FlowChart
+  * Requirements
+  * DB schema
+  * Prototype
+  * Wireframe
+  * UI Design
+  * Final App View
+  * API
+  * FlowChart
 
 * Reference
 
