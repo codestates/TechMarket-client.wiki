@@ -5,8 +5,8 @@
   * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
 * Plan
-  * Requirements
-  * DB schema
+  * [Requirements](https://github.com/codestates/TechMarket-client/wiki/Requirements)
+  * [DB schema]()
   * Prototype
   * Wireframe
   * UI Design
