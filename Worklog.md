@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/></a> 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> 
-<!-- <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/></a>  -->
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/></a>  
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=white"/></a> 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/c++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/></a> 
@@ -50,20 +50,19 @@
 
 <details>
 <summary>이승현</summary>
-<li> Position: Back-end</li>
-<li> Stack</li>
- &nbsp; &nbsp; &nbsp; 
-<img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> 
-&nbsp;
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> 
-&nbsp;
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a>
-<img src="https://img.shields.io/static/v1?label=&message=Sequelize&color=red"></a>
 
-NODE js, EXPRESS, MYSql, Sequelize, React-Native
+* Position: <strong>Back-end</strong>
+* Stack: &nbsp;
+<img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> &nbsp;
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> &nbsp; 
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> &nbsp;
+<img src="https://img.shields.io/badge/Sequelize-E34F26?style=flat-square&logo=SVGO&logoColor=reed"/></a> &nbsp;
+<img src="https://img.shields.io/badge/ReactNative-35BDB2?style=flat-square&logo=Semantic UI React&logoColor=yellow"/></a> &nbsp;
+
 
 * Contributions
   * MYSql-Sequelize-CLI 구성
+
   * 라우팅 및 관련기능 개발
      * 게시물 컨트롤러 (게시물 작성 + 이미지 업로드, 게시물삭제)
      * 검색 컨트롤러 (검색어를 통한 게시물 검색, 전체 글 목록 불러오기, 게시물 조회)
