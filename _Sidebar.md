@@ -2,7 +2,7 @@
 
 * Team
   * [Worklog](https://github.com/codestates/TechMarket-client/wiki/Worklog)
-  * Team rule
+  * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
 * Plan
  * Requirements
