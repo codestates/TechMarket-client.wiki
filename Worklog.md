@@ -4,7 +4,7 @@
 ***
 
 <details>
-<summary>유지원</summary>
+<summary>유지원(Front-end)</summary>
 
 * Position: <strong>Front-end</strong>
 * Stack: &nbsp;
@@ -45,7 +45,7 @@
 </details>
 <br>
 <details>
-<summary>안아림</summary>
+<summary>안아림(Front-end)</summary>
 
 * Position: <strong>Front-end</strong>
 * Stack: &nbsp;
@@ -68,7 +68,7 @@
 </details>
 <br>
 <details>
-<summary>임현택</summary>
+<summary>임현택(Back-end)</summary>
 
 * Position: <strong>Back-end</strong>
 * Stack: &nbsp;
@@ -93,7 +93,7 @@
 
 <br>
 <details>
-<summary>이승현</summary>
+<summary>이승현(Back-end)</summary>
 
 * Position: <strong>Back-end</strong>
 * Stack: &nbsp;
