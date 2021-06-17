@@ -1,4 +1,4 @@
-* [Main] https://github.com/codestates/TechMarket-client/wiki/%ED%99%88
+* Main
 
 * Team
   * Worklog
