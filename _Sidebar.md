@@ -4,6 +4,10 @@
   * [Worklog](https://github.com/codestates/TechMarket-client/wiki/Worklog)
   * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
+* Git Repo
+  * [client](https://github.com/codestates/TechMarket-client)
+  * [server](https://github.com/codestates/TechMarket-server)
+
 * Plan
   * [Requirements](https://github.com/codestates/TechMarket-client/wiki/Requirements)
   * [DB schema](https://github.com/codestates/TechMarket-client/wiki/DataBase-schema)
