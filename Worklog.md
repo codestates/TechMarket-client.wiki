@@ -1,9 +1,61 @@
-<li>유지원: front-end
-<li>안아림: front-end
-<li>임현택: back-end
-<li>이승현: back-end
+<p align="center"></p>
+<img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> 
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> 
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> 
+<!-- <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/></a>  -->
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=MongoDB&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/c++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/></a> 
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=Amazon%20AWS&logoColor=white"/></a>  </p>
 
-+ Stack
+
+<details>
+<summary>유지원</summary>
+
+<ul>
+<li> Position: front-end</li>
+<li> Stack:
+
+
+</ul>
+</details>
+
+
+<details>
+<summary>안아림</summary>
+<li> Position: front-end</li>
+<li> Stack:
+
+
+</ul>
+ </li>
+</details>
+
+<details>
+<summary>임현택</summary>
+<li> Position: Back-end</li>
+<li> Stack:
+
+
+</ul>
+ </li>
+</details>
+
+<details>
+<summary>이승현</summary>
+<li> Position: Back-end</li>
+<li> Stack:
+
+
+</ul>
+ </li>
+</details>+ Stack
   + NODE js, EXPRESS, MYSql, Sequelize, React-Native
 + Contributions
   + MYSql-Sequelize-CLI 구성
