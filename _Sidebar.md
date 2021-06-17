@@ -8,7 +8,7 @@
   * [Requirements](https://github.com/codestates/TechMarket-client/wiki/Requirements)
   * [DB schema](https://github.com/codestates/TechMarket-client/wiki/DataBase-schema)
   * [Prototype](https://github.com/codestates/TechMarket-client/wiki/Prototype)
-  * [API Documents]()
+  * [API Documents](https://github.com/codestates/TechMarket-client/wiki/API)
   * [FlowChart](https://github.com/codestates/TechMarket-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/TechMarket-client/wiki/Wireframe)
   * [UI Design](https://github.com/codestates/TechMarket-client/wiki/UI-Design)
