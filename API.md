@@ -1,6 +1,6 @@
 # API
 
-https://jennystr233.gitbook.io/test/
+https://vkhkhv.gitbook.io/techstates/
 
 ![](https://images.velog.io/images/iooi75/post/0ee77d99-82a7-4198-8c7b-c62eeb3d1d00/image.png)
 
