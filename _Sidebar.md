@@ -16,5 +16,3 @@
 
 * Reference
 
-* SideBar Guide Reference
-
