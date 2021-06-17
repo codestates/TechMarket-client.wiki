@@ -38,7 +38,7 @@
     * 상품 거래 완료
     * 조회수
 </details>
-
+<br>
 <details>
 <summary>안아림</summary>
 
@@ -61,6 +61,7 @@
     * figma 작업
 
 </details>
+<br>
 <details>
 <summary>임현택</summary>
 
@@ -85,7 +86,7 @@
 
 </details>
 
-
+<br>
 <details>
 <summary>이승현</summary>
 
