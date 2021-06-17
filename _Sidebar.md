@@ -12,7 +12,7 @@
   * [FlowChart](https://github.com/codestates/TechMarket-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/TechMarket-client/wiki/Wireframe)
   * [UI Design]()
-  * [Result]()
+  * [Result](https://github.com/codestates/TechMarket-client/wiki/Result)
   
 
 * Reference
