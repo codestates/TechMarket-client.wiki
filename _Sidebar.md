@@ -1,7 +1,7 @@
 * [Main](https://github.com/codestates/TechMarket-client/wiki/Main)
 
 * Team
-  * Worklog
+  * [Worklog](https://github.com/codestates/TechMarket-client/wiki/Worklog)
   * Team rule
 
 * Plan
