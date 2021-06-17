@@ -4,7 +4,7 @@
   * [Worklog](https://github.com/codestates/TechMarket-client/wiki/Worklog)
   * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
-* Git Repo
+* Git 
   * [client](https://github.com/codestates/TechMarket-client)
   * [server](https://github.com/codestates/TechMarket-server)
 
