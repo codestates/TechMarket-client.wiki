@@ -11,6 +11,7 @@
   * [API Documents](https://github.com/codestates/TechMarket-client/wiki/API)
   * [FlowChart](https://github.com/codestates/TechMarket-client/wiki/FlowChart)
   * [Wireframe](https://github.com/codestates/TechMarket-client/wiki/Wireframe)
+  * [System Architecture](https://github.com/codestates/TechMarket-client/wiki/System-Architecture)
   * [UI Design](https://github.com/codestates/TechMarket-client/wiki/UI-Design)
   * [Result](https://github.com/codestates/TechMarket-client/wiki/Result)
   
