@@ -80,23 +80,25 @@
 </details>
 <details>
 <summary>임현택</summary>
+
 * Position: <strong>Back-end</strong>
 * Stack: &nbsp;
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/></a> &nbsp;
+<img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=Amazon%20AWS&logoColor=white"/></a> &nbsp; 
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> &nbsp;
 <img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> &nbsp;
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> &nbsp; 
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> &nbsp;
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/></a> &nbsp;
-<img src="https://img.shields.io/badge/ReactNative-35BDB2?style=flat-square&logo=Semantic UI React&logoColor=yellow"/></a> &nbsp;
 
 
 * Contributions
-  * MYSql-Sequelize-CLI 구성
-
-  * 라우팅 및 관련기능 개발
-     * 게시물 컨트롤러 (게시물 작성 + 이미지 업로드, 게시물삭제)
-     * 검색 컨트롤러 (검색어를 통한 게시물 검색, 전체 글 목록 불러오기, 게시물 조회)
-     * 댓글 기능
-     * 카카오맵 api이용 지도 팝업, 장소 검색
+  * Git workflow 설계
+  * 토큰 인증 개발
+    * 로그인
+    * 사용자 정보 조회
+  * Gitbook을 이용한 API 설계
+  * System Architecture 설계
+  * Cloud Front 및 로드밸런서를 이용한 보안 설계
+  * aws s3 도메인 연결 및 배포
 
 </details>
 
