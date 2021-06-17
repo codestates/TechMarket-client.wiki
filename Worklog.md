@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=Rounded&text=Techstates%20member&animation=blinking&color=timeAuto)
+![header](https://capsule-render.vercel.app/api?type=Waving&text=Techstates%20member&animation=twinkling&color=gradient)
 
 
 ***
