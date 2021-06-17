@@ -5,8 +5,8 @@
   * [Team rule](https://github.com/codestates/TechMarket-client/wiki/Team-Rule)
 
 * Git 
-  * [client](https://github.com/codestates/TechMarket-client)
-  * [server](https://github.com/codestates/TechMarket-server)
+  * [Client](https://github.com/codestates/TechMarket-client)
+  * [Server](https://github.com/codestates/TechMarket-server)
 
 * Plan
   * [Requirements](https://github.com/codestates/TechMarket-client/wiki/Requirements)
