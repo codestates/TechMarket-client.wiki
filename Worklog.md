@@ -51,10 +51,19 @@
 <summary>이승현</summary>
 <li> Position: Back-end</li>
 <li> Stack</li>
- NODE js, EXPRESS, MYSql, Sequelize, React-Native
+ &nbsp; &nbsp; &nbsp; 
+<img src="https://img.shields.io/badge/express-1572B6?style=flat-square&logo=EXPRESS&logoColor=red"/></a> 
+&nbsp;
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/></a> 
+&nbsp;
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a>
 
- * MYSql-Sequelize-CLI 구성
-  라우팅 및 관련기능 개발
+
+NODE js, EXPRESS, MYSql, Sequelize, React-Native
+<li>Contributions</li>
+ &nbsp; &nbsp; &nbsp; MYSql-Sequelize-CLI 구성<br>
+  
+라우팅 및 관련기능 개발
       게시물 컨트롤러 (게시물 작성 + 이미지 업로드, 게시물삭제)
       검색 컨트롤러 (검색어를 통한 게시물 검색, 전체 글 목록 불러오기, 게시물 조회)
       댓글 기능
